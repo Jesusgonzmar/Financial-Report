@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or report, please cite it as below."
+title: "Volatility modelling and risk management of Amazon (AMZN) returns"
+type: software
+version: 1.1.0
+date-released: 2026-12-11
+license: MIT
+authors:
+  - alias: "Jesusgonzmar"
+repository-code: "https://github.com/Jesusgonzmar/Financial-Report"
+keywords:
+  - garch
+  - value at risk
+  - expected shortfall
+  - financial econometrics
+  - r
